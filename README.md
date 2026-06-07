@@ -144,7 +144,7 @@ Customized experiences for Citizens, Officers, and Administrators with secure ac
 
 ---
 
-## 👥 Team KrishnaSakha
+## 👥 Team Code Crafters
 
 | Team Member                    | LinkedIn Profile                                                      | GitHub Profile                                   |
 | ------------------------------ | --------------------------------------------------------------------- | ------------------------------------------------ |
