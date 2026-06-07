@@ -1,14 +1,14 @@
-🌱 HarvestMind (AgriPredict)
+# 🌱 HarvestMind (AgriPredict)
 
-AI-Powered Agricultural Intelligence & Crop Prediction Platform
+### AI-Powered Agricultural Intelligence & Crop Prediction Platform
 
 HarvestMind is an advanced agricultural technology platform that empowers farmers and agricultural stakeholders with data-driven insights for smarter decision-making. By combining machine learning, predictive analytics, AI-powered assistance, and real-time agricultural intelligence, the platform helps optimize crop yield, improve soil health, and support sustainable farming practices.
 
 ---
 
-📖 About The Project
+## 📖 About The Project
 
-HarvestMind (AgriPredict) is a smart agricultural intelligence platform featured by the ISTE Student Chapter, Mohan Babu University. The platform is designed to support farmers and agricultural stakeholders through machine learning-powered predictions, intelligent recommendations, and data-driven farming insights.
+HarvestMind (AgriPredict) is a smart agricultural intelligence platform featured by the **ISTE Student Chapter, Mohan Babu University**. The platform is designed to support farmers and agricultural stakeholders through machine learning-powered predictions, intelligent recommendations, and data-driven farming insights.
 
 By combining crop yield forecasting, fertilizer recommendation systems, AI-assisted guidance, and analytical tools, HarvestMind helps users make informed agricultural decisions while improving productivity, efficiency, and resource management.
 
@@ -16,25 +16,25 @@ This repository contains the source code, machine learning models, and supportin
 
 ---
 
-🏆 Highlights
+## 🏆 Highlights
 
-- 🌾 AI-Powered Crop Yield Prediction
-- 🧪 Intelligent Fertilizer Recommendation System
-- 🤖 Multilingual Agricultural AI Assistant
-- 🗺️ Interactive Global Mapping
-- 📊 Real-Time Agricultural Analytics
-- 🔐 Role-Based User Access Management
-- 🌟 Student Innovation Showcase
+* 🌾 AI-Powered Crop Yield Prediction
+* 🧪 Intelligent Fertilizer Recommendation System
+* 🤖 Multilingual Agricultural AI Assistant
+* 🗺️ Interactive Global Mapping
+* 📊 Real-Time Agricultural Analytics
+* 🔐 Role-Based Access Management
+* 🌟 Student Innovation Showcase
 
 ---
 
-🌐 Live Demo
+## 🌐 Live Demo
 
 🔗 https://astonishing-nurturing-production-6509.up.railway.app
 
 ---
 
-❓ Problem Statement
+## ❓ Problem Statement
 
 Agriculture often involves uncertainties related to crop productivity, soil nutrient management, and changing environmental conditions. Farmers frequently lack access to accurate predictive tools and timely recommendations that can help maximize yields while minimizing resource wastage.
 
@@ -42,126 +42,120 @@ The absence of centralized, intelligent decision-support systems can lead to ine
 
 ---
 
-💡 Solution
+## 💡 Solution
 
 HarvestMind provides a unified agricultural intelligence platform that combines machine learning predictions, AI-powered assistance, and analytical tools to support farmers throughout the cultivation lifecycle.
 
 The platform enables users to forecast crop yields, determine optimal fertilizer requirements, access intelligent farming guidance, and visualize agricultural data through an intuitive interface.
 
-🌾 Crop Yield Prediction
+### 🌾 Crop Yield Prediction
 
 Predict expected crop yields using machine learning models trained on agricultural and environmental datasets.
 
-🧪 Fertilizer Recommendation System
+### 🧪 Fertilizer Recommendation System
 
 Generate fertilizer recommendations based on soil conditions, crop requirements, and nutrient analysis.
 
-🤖 Smart Agri-Bot
+### 🤖 Smart Agri-Bot
 
 An AI-powered assistant capable of providing contextual farming guidance, multilingual support, weather-aware insights, and agricultural recommendations.
 
-📊 Agricultural Analytics
+### 📊 Agricultural Analytics
 
 Visualize agricultural trends, predictions, and operational insights through interactive dashboards.
 
 ---
 
-✨ Key Features
+## ✨ Key Features
 
-🌾 AI Crop Yield Prediction
+### 🌾 AI Crop Yield Prediction
 
 Leverages CatBoost machine learning models to estimate crop productivity based on farm and environmental conditions.
 
-🧪 Fertilizer Recommendation Engine
+### 🧪 Fertilizer Recommendation Engine
 
 Uses XGBoost-based prediction models to recommend suitable fertilizers for improved crop health and productivity.
 
-🤖 AI Agricultural Assistant
+### 🤖 AI Agricultural Assistant
 
 Provides conversational support, farming recommendations, weather-aware insights, and multilingual interactions.
 
-🗺️ Interactive Mapping
+### 🗺️ Interactive Mapping
 
 Visualizes agricultural locations and geographical information using modern mapping technologies.
 
-📊 Real-Time Analytics
+### 📊 Real-Time Analytics
 
 Interactive dashboards for monitoring agricultural metrics, prediction results, and farming insights.
 
-🔐 Role-Based Access Control
+### 🔐 Role-Based Access Control
 
 Customized experiences for Citizens, Officers, and Administrators with secure access management.
 
 ---
 
-🛠️ Technology Stack
+## 🛠️ Technology Stack
 
-Frontend
+### Frontend
 
-- React 18
-- Vite
-- Tailwind CSS
-- shadcn/ui
-- Framer Motion
-- Recharts
+* React 18
+* Vite
+* Tailwind CSS
+* shadcn/ui
+* Framer Motion
+* Recharts
 
-Backend
+### Backend
 
-- Node.js
-- Express.js
+* Node.js
+* Express.js
 
-Database
+### Database
 
-- MySQL
-- Drizzle ORM
+* MySQL
+* Drizzle ORM
 
-Machine Learning
+### Machine Learning
 
-- Python
-- Scikit-Learn
-- CatBoost
-- XGBoost
+* Python
+* Scikit-Learn
+* CatBoost
+* XGBoost
 
-Additional Technologies
+### Additional Technologies
 
-- TypeScript
-- Zod
-- React Leaflet
-- Gemini AI Integration
-
----
-
-🏗️ System Architecture
-
-Farmers / Agricultural Stakeholders
-                │
-                ▼
-          HarvestMind Platform
-                │
-      ┌─────────┼─────────┐
-      ▼         ▼         ▼
- Yield      AI Agri     Fertilizer
-Prediction    Bot      Recommendation
-      │         │         │
-      └─────────┼─────────┘
-                ▼
-      Database & ML Models
+* TypeScript
+* Zod
+* React Leaflet
+* Gemini AI Integration
 
 ---
 
-👥 Team KrishnaSakha
+## 🏗️ System Architecture
 
-Team Member| LinkedIn| GitHub
-Muni Gopi Krishna Bodagala| "LinkedIn" (https://www.linkedin.com/in/gopikrishnabodagala/)| "GitHub" (https://github.com/GopikrishnaBodagala)
-Perugu Jagan Pooja| "LinkedIn" (https://www.linkedin.com/in/perugu-jagan-pooja-844794407/)| "GitHub" (https://github.com/Perugujaganpooja)
-M Ramesh| "LinkedIn" (https://www.linkedin.com/in/ramesh-manikala-285019328/)| "GitHub" (https://github.com/Ramesh-ram767)
-TR Dharshan| "LinkedIn" (https://www.linkedin.com/in/dharshan-kumar-tr-797332326/)| "GitHub" (https://github.com/Dharshan-2307)
+| Layer              | Components                                                              |
+| ------------------ | ----------------------------------------------------------------------- |
+| User Layer         | Farmers, Agricultural Stakeholders                                      |
+| Application Layer  | HarvestMind Platform                                                    |
+| Intelligence Layer | Crop Yield Prediction, Smart Agri-Bot, Fertilizer Recommendation Engine |
+| Data Layer         | MySQL Database, Agricultural Datasets                                   |
+| AI/ML Layer        | CatBoost Models, XGBoost Models, Gemini AI                              |
+| Analytics Layer    | Dashboards, Insights, Reports                                           |
 
 ---
 
+## 👥 Team KrishnaSakha
 
+| Team Member                    | LinkedIn Profile                                                      | GitHub Profile                                   |
+| ------------------------------ | --------------------------------------------------------------------- | ------------------------------------------------ |
+| **Muni Gopi Krishna Bodagala** | [LinkedIn](https://www.linkedin.com/in/gopikrishnabodagala/)          | [GitHub](https://github.com/GopikrishnaBodagala) |
+| **Perugu Jagan Pooja**         | [LinkedIn](https://www.linkedin.com/in/perugu-jagan-pooja-844794407/) | [GitHub](https://github.com/Perugujaganpooja)    |
+| **M Ramesh**                   | [LinkedIn](https://www.linkedin.com/in/ramesh-manikala-285019328/)    | [GitHub](https://github.com/Ramesh-ram767)       |
+| **TR Dharshan**                | [LinkedIn](https://www.linkedin.com/in/dharshan-kumar-tr-797332326/)  | [GitHub](https://github.com/Dharshan-2307)       |
 
-🌟 ISTE Showcase
+---
+
+## 🌟 ISTE Showcase
 
 HarvestMind is part of the project showcase initiative maintained by the ISTE Student Chapter, Mohan Babu University. Through this repository, we aim to highlight student-built solutions that address practical challenges using technology, innovation, and creative thinking.
 
@@ -169,8 +163,10 @@ The project demonstrates how emerging technologies such as artificial intelligen
 
 ---
 
-<div align="center">Developed with ❤️ by Team KrishnaSakha
+<div align="center">
 
-Empowering Agriculture Through Intelligence
+### Developed with ❤️ by Team KrishnaSakha
+
+**Empowering Agriculture Through Intelligence**
 
 </div>
